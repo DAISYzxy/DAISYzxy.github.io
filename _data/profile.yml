@@ -5,7 +5,7 @@ en:
     - >-
       My research focuses on <strong>data-centric AI, knowledge-driven reasoning, and large language models</strong>, with applications in document understanding and financial intelligence.
     - >-
-      Our <strong>K-Quant startup project</strong> received the <mark>Huawei OlympusMons Pioneer Award (2025)</mark>, won the <mark>Gold Medal with Jury Congratulations</mark> at the 2026 Geneva Invention Exhibition (<strong>top 2% worldwide; highest award in China that year</strong>), and won the <mark>Fintechathon 2025 championship</mark>. I received <strong>First Prize in CCF Academic Presentation</strong> and serve as a reviewer for <strong>TKDE, TCSS, KDD, and CIKM</strong>.
+      Our <strong>K-Quant startup project</strong> received the <mark>Huawei OlympusMons Pioneer Award (2025)</mark>, won the <mark>Gold Medal with Jury Congratulations</mark> at the 2026 Geneva Invention Exhibition (<strong>top 2% worldwide; highest award in China that year</strong>), and won the <mark>Fintechathon 2025 championship</mark>. I received <strong>First Prize in CCF Academic Presentation</strong> in 2025 and serve as a reviewer for <strong>TKDE, TCSS, KDD, and CIKM</strong>.
   future:
     intro: >-
       My future research will explore how data systems and <strong>multi-agent systems</strong> can support one another. Moving from optimizing information for a single model to coordinating multiple agents, I aim to make agent reasoning and execution more <strong>reliable, cost-effective, and scalable</strong>.
@@ -53,7 +53,7 @@ en:
     - year: "2025"
       title: "Fintechathon Champion"
       detail: "With the startup project K-Quant."
-    - year: ""
+    - year: "2025"
       title: "First Prize in CCF Academic Presentation"
       detail: ""
     - year: "2026"
@@ -107,7 +107,7 @@ zh:
     - >-
       我的研究聚焦<strong>以数据为中心的人工智能、知识驱动推理与大语言模型</strong>，面向文档理解与金融智能等应用。
     - >-
-      我们的 <strong>K-Quant 创业项目</strong>获得了 <mark>2025 年华为奥林帕斯先锋奖</mark>、<mark>2026 年日内瓦国际发明展评审团嘉许金奖</mark>（<strong>全球前 2%；本年度中国最高奖项</strong>）及 <mark>Fintechathon 2025 冠军</mark>。我曾获<strong>CCF 学术报告一等奖</strong>，并担任 <strong>TKDE、TCSS、KDD 和 CIKM</strong> 审稿人。
+      我们的 <strong>K-Quant 创业项目</strong>获得了 <mark>2025 年华为奥林帕斯先锋奖</mark>、<mark>2026 年日内瓦国际发明展评审团嘉许金奖</mark>（<strong>全球前 2%；本年度中国最高奖项</strong>）及 <mark>Fintechathon 2025 冠军</mark>。我于 2025 年获<strong>CCF 学术报告一等奖</strong>，并担任 <strong>TKDE、TCSS、KDD 和 CIKM</strong> 审稿人。
   future:
     intro: >-
       我未来的研究将探索数据系统与<strong>多智能体系统</strong>如何相互支持，从优化单个模型获取的信息，进一步走向多个智能体之间的协调，致力于构建<strong>可靠、高效且可扩展</strong>的智能体推理与执行系统。
@@ -155,7 +155,7 @@ zh:
     - year: "2025"
       title: "Fintechathon 冠军"
       detail: "与 K-Quant 创业项目团队共同获得。"
-    - year: ""
+    - year: "2025"
       title: "CCF 学术报告一等奖"
       detail: ""
     - year: "2026"
