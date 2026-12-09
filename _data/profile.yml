@@ -5,7 +5,7 @@ en:
     - >-
       My research focuses on <strong>data-centric AI, knowledge-driven reasoning, and large language models</strong>, with applications in document understanding and financial intelligence.
     - >-
-      Our <strong>K-Quant startup project</strong> received the <mark>Huawei OlympusMons Pioneer Award (2025)</mark>, won the <mark>Gold Medal with Jury Congratulations</mark> at the 2026 Geneva Invention Exhibition (<strong>top 2% worldwide; highest award in China that year</strong>), and won the <mark>Fintechathon 2025 championship</mark>. I received <strong>First Prize in CCF Academic Presentation</strong> in 2025 and serve as a reviewer for <strong>TKDE, TCSS, KDD, and CIKM</strong>.
+      Our <strong>K-Quant startup project</strong> won the <mark>Gold Medal with Jury Congratulations</mark> at the 2026 Geneva Invention Exhibition (<strong>top 2% worldwide; highest award in China that year</strong>), received the <mark>Huawei OlympusMons Pioneer Award (2025)</mark>, and won the <mark>Fintechathon 2025 championship</mark>. I received <strong>First Prize in CCF Academic Presentation</strong> in 2025 and serve as a reviewer for <strong>TKDE, TCSS, KDD, and CIKM</strong>.
   future:
     intro: >-
       My future research will explore how data systems and <strong>multi-agent systems</strong> can support one another. Moving from optimizing information for a single model to coordinating multiple agents, I aim to make agent reasoning and execution more <strong>reliable, cost-effective, and scalable</strong>.
@@ -27,8 +27,8 @@ en:
       description: "Efficient retrieval, summarization, and evidence selection for long-context and multimodal document understanding; data systems for AI agents."
       publication_ids:
         - rst-sketch
-        - rag-sketch
         - hypergraph-qa
+        - rag-sketch
         - agent-centric-data
     - id: knowledge
       title: "Knowledge Construction & Data Quality"
@@ -87,18 +87,18 @@ en:
     - institution: "The Hong Kong Polytechnic University (PolyU)"
       title: "LingCopilot: An LLM-Empowered Multi-agents No-Code Quantitative Trading System"
   services:
-    - type: "Journal Reviewer"
-      venue: "IEEE Transactions on Knowledge and Data Engineering (TKDE)"
-      years: "2024, 2026"
-    - type: "Journal Reviewer"
-      venue: "IEEE Transactions on Computational Social Systems (TCSS)"
-      years: "2025"
     - type: "Conference Reviewer"
       venue: "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)"
       years: "2027"
+    - type: "Journal Reviewer"
+      venue: "IEEE Transactions on Knowledge and Data Engineering (TKDE)"
+      years: "2026, 2024"
     - type: "Conference Reviewer"
       venue: "ACM International Conference on Information and Knowledge Management (CIKM)"
       years: "2026"
+    - type: "Journal Reviewer"
+      venue: "IEEE Transactions on Computational Social Systems (TCSS)"
+      years: "2025"
 
 zh:
   bio:
@@ -107,7 +107,7 @@ zh:
     - >-
       我的研究聚焦<strong>以数据为中心的人工智能、知识驱动推理与大语言模型</strong>，面向文档理解与金融智能等应用。
     - >-
-      我们的 <strong>K-Quant 创业项目</strong>获得了 <mark>2025 年华为奥林帕斯先锋奖</mark>、<mark>2026 年日内瓦国际发明展评审团嘉许金奖</mark>（<strong>全球前 2%；本年度中国最高奖项</strong>）及 <mark>Fintechathon 2025 冠军</mark>。我于 2025 年获<strong>CCF 学术报告一等奖</strong>，并担任 <strong>TKDE、TCSS、KDD 和 CIKM</strong> 审稿人。
+      我们的 <strong>K-Quant 创业项目</strong>获得了 <mark>2026 年日内瓦国际发明展评审团嘉许金奖</mark>（<strong>全球前 2%；本年度中国最高奖项</strong>）、<mark>2025 年华为奥林帕斯先锋奖</mark>及 <mark>Fintechathon 2025 冠军</mark>。我于 2025 年获<strong>CCF 学术报告一等奖</strong>，并担任 <strong>TKDE、TCSS、KDD 和 CIKM</strong> 审稿人。
   future:
     intro: >-
       我未来的研究将探索数据系统与<strong>多智能体系统</strong>如何相互支持，从优化单个模型获取的信息，进一步走向多个智能体之间的协调，致力于构建<strong>可靠、高效且可扩展</strong>的智能体推理与执行系统。
@@ -129,8 +129,8 @@ zh:
       description: "研究长上下文与多模态文档理解中的高效检索、摘要生成和证据选择，以及面向智能体的数据系统。"
       publication_ids:
         - rst-sketch
-        - rag-sketch
         - hypergraph-qa
+        - rag-sketch
         - agent-centric-data
     - id: knowledge
       title: "知识构建与数据质量"
@@ -189,15 +189,15 @@ zh:
     - institution: "香港理工大学（PolyU）"
       title: "LingCopilot: An LLM-Empowered Multi-agents No-Code Quantitative Trading System"
   services:
-    - type: "期刊审稿人"
-      venue: "IEEE Transactions on Knowledge and Data Engineering（TKDE）"
-      years: "2024, 2026"
-    - type: "期刊审稿人"
-      venue: "IEEE Transactions on Computational Social Systems（TCSS）"
-      years: "2025"
     - type: "会议审稿人"
       venue: "ACM SIGKDD Conference on Knowledge Discovery and Data Mining（KDD）"
       years: "2027"
+    - type: "期刊审稿人"
+      venue: "IEEE Transactions on Knowledge and Data Engineering（TKDE）"
+      years: "2026, 2024"
     - type: "会议审稿人"
       venue: "ACM International Conference on Information and Knowledge Management（CIKM）"
       years: "2026"
+    - type: "期刊审稿人"
+      venue: "IEEE Transactions on Computational Social Systems（TCSS）"
+      years: "2025"
