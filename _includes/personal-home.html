@@ -15,7 +15,7 @@
       <a href="#future-research">{% if cn %}未来研究方向{% else %}Future research{% endif %}</a>
     </div>
   </div>
-  <figure class="portrait"><img src="{{ '/images/profile.png' | relative_url }}" width="1920" height="1280" alt="{% if cn %}朱心怡{% else %}Portrait of Xinyi Zhu{% endif %}" fetchpriority="high"><figcaption>Xinyi Zhu</figcaption></figure>
+  <figure class="portrait"><img src="{{ '/images/portrait.jpg' | relative_url }}" width="1220" height="1531" alt="{% if cn %}朱心怡{% else %}Portrait of Xinyi Zhu{% endif %}" fetchpriority="high"><figcaption>Xinyi Zhu</figcaption></figure>
 </section>
 
 <section class="section future-section" aria-labelledby="future-research">
@@ -38,8 +38,8 @@
 </section>
 
 <section class="section" aria-labelledby="selected-publications">
-  <div class="section-heading"><h2 id="selected-publications">{% if cn %}代表论文{% else %}Selected Publications{% endif %}</h2><a href="{{ pubs_url | relative_url }}">{% if cn %}全部论文{% else %}All publications{% endif %}</a></div>
-  <ul class="publication-list">{% for paper in site.data.publications %}{% if paper.selected %}{% include personal-publication.html paper=paper %}{% endif %}{% endfor %}</ul>
+  <div class="section-heading"><h2 id="selected-publications">{% if cn %}论文发表{% else %}Publications{% endif %}</h2><a href="{{ pubs_url | relative_url }}">{% if cn %}论文专页{% else %}Publication page{% endif %}</a></div>
+  <ul class="publication-list">{% for paper in site.data.publications %}{% include personal-publication.html paper=paper %}{% endfor %}</ul>
 </section>
 
 <section class="section" aria-labelledby="honors">

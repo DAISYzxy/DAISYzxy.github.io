@@ -4,7 +4,6 @@
   venue: "KDD 2027"
   status: "Accepted"
   pdf: ""
-  code: ""
   selected: true
   topic: llm
 
@@ -14,7 +13,6 @@
   venue: "ICDE 2027"
   status: ""
   pdf: ""
-  code: ""
   selected: false
   topic: llm
 
@@ -24,7 +22,6 @@
   venue: "SIGMOD 2026"
   status: ""
   pdf: "https://dl.acm.org/doi/abs/10.1145/3802111"
-  code: ""
   selected: true
   topic: llm
 
@@ -34,7 +31,6 @@
   venue: "VLDB 2025"
   status: ""
   pdf: "https://dl.acm.org/doi/10.14778/3742728.3742740"
-  code: "https://github.com/DAISYzxy/OpenMEL"
   selected: true
   topic: knowledge
 
@@ -44,7 +40,6 @@
   venue: "ICDE 2024"
   status: ""
   pdf: "https://ieeexplore.ieee.org/document/10597985"
-  code: "https://github.com/DAISYzxy/Triple-d"
   selected: true
   topic: knowledge
 
@@ -54,7 +49,6 @@
   venue: "DASFAA 2023"
   status: ""
   pdf: "https://link.springer.com/chapter/10.1007/978-3-031-30672-3_48"
-  code: "https://github.com/K-Quant/HiDy"
   selected: true
   topic: finance
 
@@ -64,7 +58,6 @@
   venue: "ICDE 2023"
   status: ""
   pdf: "https://ieeexplore.ieee.org/document/10184672"
-  code: "https://github.com/K-Quant/K-Quant"
   selected: true
   topic: finance
 
@@ -74,7 +67,6 @@
   venue: "ACM Computing Surveys"
   status: ""
   pdf: "https://dl.acm.org/doi/full/10.1145/3773079"
-  code: ""
   selected: false
   topic: finance
 
@@ -84,6 +76,5 @@
   venue: ""
   status: "under review"
   pdf: ""
-  code: ""
   selected: false
   topic: llm

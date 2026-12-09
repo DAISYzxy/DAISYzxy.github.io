@@ -3,11 +3,10 @@
 <li class="publication" id="{{ paper.id }}">
   <div class="publication-citation">{% if paper.venue != '' %}<span class="venue">[{{ paper.venue }}]</span> {% endif %}<span class="authors">{{ paper.authors | escape | replace: 'Xinyi Zhu', '<strong class="own-name">Xinyi Zhu</strong>' }}</span></div>
   <{{ heading_tag }} class="publication-title">{{ paper.title }}</{{ heading_tag }}>
-  {% if paper.status != '' or paper.pdf != '' or paper.code != '' %}
+  {% if paper.status != '' or paper.pdf != '' %}
   <div class="publication-links">
     {% if paper.status == 'under review' %}<span class="paper-status">(under review)</span>{% elsif paper.status != '' %}<span class="paper-status">{{ paper.status }}</span>{% endif %}
     {% if paper.pdf != '' %}<a href="{{ paper.pdf }}" aria-label="Paper: {{ paper.title | escape }}">PDF</a>{% endif %}
-    {% if paper.code != '' %}<a href="{{ paper.code }}" aria-label="Code: {{ paper.title | escape }}">Code</a>{% endif %}
   </div>
   {% endif %}
 </li>
