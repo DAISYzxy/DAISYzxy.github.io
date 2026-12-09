@@ -12,13 +12,21 @@
       <a class="email-link" href="mailto:xinyizhu@hkbu.edu.hk">xinyizhu@hkbu.edu.hk</a>
       <a href="https://github.com/DAISYzxy">GitHub</a>
       <a href="{{ '/files/Resume_Xinyi.pdf' | relative_url }}">{% if cn %}简历 PDF{% else %}CV PDF{% endif %}</a>
+      <a href="#future-research">{% if cn %}未来研究方向{% else %}Future research{% endif %}</a>
     </div>
   </div>
-  <figure class="portrait"><img src="{{ '/images/profile.png' | relative_url }}" width="1920" height="1280" alt="{% if cn %}朱心怡{% else %}Portrait of Xinyi Zhu{% endif %}" fetchpriority="high"><figcaption>Xinyi Zhu <span>· Daisy</span></figcaption></figure>
+  <figure class="portrait"><img src="{{ '/images/profile.png' | relative_url }}" width="1920" height="1280" alt="{% if cn %}朱心怡{% else %}Portrait of Xinyi Zhu{% endif %}" fetchpriority="high"><figcaption>Xinyi Zhu</figcaption></figure>
+</section>
+
+<section class="section future-section" aria-labelledby="future-research">
+  <div class="section-heading"><h2 id="future-research">{% if cn %}未来研究方向{% else %}Future Research Directions{% endif %}</h2><span class="section-aside">{% if cn %}多智能体系统{% else %}Multi-Agent Systems{% endif %}</span></div>
+  <p class="future-intro">{{ profile.future.intro }}</p>
+  <div class="future-grid">{% for direction in profile.future.directions %}<article class="future-direction"><p class="future-focus">{{ direction.focus }}</p><h3>{{ direction.title }}</h3><p>{{ direction.description }}</p></article>{% endfor %}</div>
+  <aside class="collaboration" aria-labelledby="collaborate"><div><h3 id="collaborate">{{ profile.future.collaboration_title }}</h3><p>{{ profile.future.collaboration_text }}</p></div><a class="collaboration-link" href="mailto:xinyizhu@hkbu.edu.hk">{% if cn %}欢迎联系我{% else %}Get in touch{% endif %}<span>xinyizhu@hkbu.edu.hk</span></a></aside>
 </section>
 
 <section class="section" aria-labelledby="research">
-  <div class="section-heading"><h2 id="research">{% if cn %}研究方向{% else %}Research Directions{% endif %}</h2><span class="section-aside">{% if cn %}从数据到知识，再到智能{% else %}From data to knowledge to intelligence{% endif %}</span></div>
+  <div class="section-heading"><h2 id="research">{% if cn %}已有研究基础{% else %}Research Foundations{% endif %}</h2><span class="section-aside">{% if cn %}从数据到知识，再到智能{% else %}From data to knowledge to intelligence{% endif %}</span></div>
   <div class="research-grid">
     {% for direction in profile.directions %}
     <article class="research-direction">
@@ -27,11 +35,6 @@
     </article>
     {% endfor %}
   </div>
-</section>
-
-<section class="section" aria-labelledby="news">
-  <div class="section-heading"><h2 id="news">{% if cn %}最新动态{% else %}Recent Updates{% endif %}</h2></div>
-  <ul class="news-list">{% for item in profile.news %}<li><span class="news-date">{{ item.date }}</span><div>{{ item.text }}</div></li>{% endfor %}</ul>
 </section>
 
 <section class="section" aria-labelledby="selected-publications">
