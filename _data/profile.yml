@@ -45,11 +45,11 @@ en:
         - stock-prediction-survey
   honors:
     - year: "2026"
-      title: "Gold Medal with Jury Congratulations"
-      detail: "Geneva Invention Exhibition, with the startup project K-Quant. Top 2% worldwide; highest award in China that year."
-    - year: "2026"
       title: "Excellent PhD Defense"
       detail: "The Hong Kong University of Science and Technology (Guangzhou)."
+    - year: "2026"
+      title: "Gold Medal with Jury Congratulations"
+      detail: "Geneva Invention Exhibition, with the startup project K-Quant. Top 2% worldwide; highest award in China that year."
     - year: "2025"
       title: "Huawei OlympusMons Pioneer Award"
       detail: "With the startup project K-Quant, for addressing the Agentic AI-Native Data Foundation Challenge."
@@ -147,11 +147,11 @@ zh:
         - stock-prediction-survey
   honors:
     - year: "2026"
-      title: "日内瓦国际发明展评审团嘉许金奖"
-      detail: "与 K-Quant 创业项目团队共同获得。全球前 2%；本年度中国最高奖项。"
-    - year: "2026"
       title: "Excellent PhD Defense"
       detail: "香港科技大学（广州）。"
+    - year: "2026"
+      title: "日内瓦国际发明展评审团嘉许金奖"
+      detail: "与 K-Quant 创业项目团队共同获得。全球前 2%；本年度中国最高奖项。"
     - year: "2025"
       title: "华为奥林帕斯先锋奖"
       detail: "与 K-Quant 创业项目团队共同获得，研究课题为 Agentic AI-Native Data Foundation Challenge。"
