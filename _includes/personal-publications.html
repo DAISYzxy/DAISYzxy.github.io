@@ -1,0 +1,3 @@
+{% assign cn = false %}{% if page.lang == 'zh' %}{% assign cn = true %}{% endif %}
+<div class="page-intro"><p class="eyebrow">{% if cn %}研究成果{% else %}Research{% endif %}</p><h1>{% if cn %}论文发表{% else %}Publications{% endif %}</h1><p>{% if cn %}数据、知识与大语言模型：从数据准备到推理与生成。{% else %}Data, knowledge, and large language models: from data preparation to reasoning and generation.{% endif %}</p></div>
+<ul class="publication-list full-publication-list">{% for paper in site.data.publications %}{% include personal-publication.html paper=paper heading='h2' %}{% endfor %}</ul>

@@ -1,0 +1,191 @@
+en:
+  bio:
+    - >-
+      I am <strong>Xinyi Zhu (Daisy)</strong>, an incoming <strong>Research Assistant Professor at Hong Kong Baptist University (HKBU)</strong>, starting on <strong>4 January 2027</strong>. I earned my Ph.D. in Data Science and Analytics from HKUST (Guangzhou) in November 2026 and received the <mark>Excellent PhD Defense</mark> distinction.
+    - >-
+      My research focuses on <strong>data-centric AI, knowledge-driven reasoning, and large language models</strong>, with applications in document understanding and financial intelligence. I am the <strong>sole first author of six papers</strong> across <strong>KDD, SIGMOD, VLDB, ICDE, and DASFAA</strong>, including an accepted KDD 2027 paper.
+    - >-
+      Our <strong>K-Quant startup project</strong> received the <mark>Huawei OlympusMons Pioneer Award (2025)</mark>, won the <mark>Gold Medal with Jury Congratulations</mark> at the Geneva Invention Exhibition (<strong>top 2% worldwide; highest award in China that year</strong>), and won the <mark>Fintechathon 2025 championship</mark>. I received <strong>First Prize in CCF Academic Presentation</strong> and serve as a reviewer for <strong>TKDE, TCSS, KDD, and CIKM</strong>.
+  directions:
+    - id: llm
+      title: "Data Management for LLMs"
+      description: "Efficient retrieval, summarization, and evidence selection for long-context and multimodal document understanding; data systems for AI agents."
+      publication_ids:
+        - rst-sketch
+        - rag-sketch
+        - hypergraph-qa
+        - agent-centric-data
+    - id: knowledge
+      title: "Knowledge Construction & Data Quality"
+      description: "Multimodal entity linking and denoising distant supervision to build reliable knowledge and high-quality data for AI."
+      publication_ids:
+        - openmel
+        - triple-d
+    - id: finance
+      title: "Knowledge-Driven Financial Intelligence"
+      description: "Dynamic and temporal financial knowledge bases, knowledge-informed stock prediction, and intelligent financial applications."
+      publication_ids:
+        - hit
+        - t-finkb
+        - stock-prediction-survey
+  news:
+    - date: "04 Jan 2027"
+      text: "I will join Hong Kong Baptist University as a <strong>Research Assistant Professor</strong>."
+    - date: "Accepted"
+      text: "<strong>RST-Sketch</strong>, our work on scalable LLM-based summarization beyond query-driven retrieval, has been accepted to <strong>KDD 2027</strong>."
+    - date: "Nov 2026"
+      text: "I completed my Ph.D. at HKUST (Guangzhou), receiving the <strong>Excellent PhD Defense</strong> distinction."
+    - date: "2025"
+      text: "Our <strong>K-Quant</strong> project received the <strong>Huawei OlympusMons Pioneer Award</strong> and won the <strong>Fintechathon championship</strong>."
+  honors:
+    - year: ""
+      title: "Gold Medal with Jury Congratulations"
+      detail: "Geneva Invention Exhibition, with the startup project K-Quant. Top 2% worldwide; highest award in China that year."
+    - year: "2025"
+      title: "Huawei OlympusMons Pioneer Award"
+      detail: "With the startup project K-Quant, for addressing the Agentic AI-Native Data Foundation Challenge."
+    - year: "2025"
+      title: "Fintechathon Champion"
+      detail: "With the startup project K-Quant."
+    - year: ""
+      title: "First Prize in CCF Academic Presentation"
+      detail: ""
+    - year: "2026"
+      title: "Excellent PhD Defense"
+      detail: "The Hong Kong University of Science and Technology (Guangzhou)."
+    - year: "2023"
+      title: "FinTech Olympiad Silver Medal"
+      detail: "With the startup project K-Quant."
+    - year: "2023"
+      title: "FinTech Awards — University and College Silver Medal"
+      detail: "With the startup project K-Quant."
+    - year: ""
+      title: "Academic Merit Scholarship"
+      detail: "Nankai University."
+  education:
+    - period: "09/2022–11/2026"
+      institution: "The Hong Kong University of Science and Technology (Guangzhou)"
+      degree: "Ph.D. in Data Science and Analytics"
+      detail: "Excellent PhD Defense · Advisor: Prof. Lei Chen"
+    - period: "09/2021–06/2022"
+      institution: "The Hong Kong University of Science and Technology"
+      degree: "M.Sc. in Big Data Technology"
+      detail: ""
+    - period: "09/2017–06/2021"
+      institution: "Nankai University"
+      degree: "Double Degree in Information Security and Law"
+      detail: ""
+  talks:
+    - institution: "Hong Kong Baptist University (HKBU)"
+      title: "Data-Centric AI in Finance: Enabling Knowledge-Driven Reasoning from Data Preparation to Generation"
+    - institution: "The Hong Kong Polytechnic University (PolyU)"
+      title: "LingCopilot: An LLM-Empowered Multi-agents No-Code Quantitative Trading System"
+  services:
+    - type: "Journal Reviewer"
+      venue: "IEEE Transactions on Knowledge and Data Engineering (TKDE)"
+      years: "2024, 2026"
+    - type: "Journal Reviewer"
+      venue: "IEEE Transactions on Computational Social Systems (TCSS)"
+      years: "2025"
+    - type: "Conference Reviewer"
+      venue: "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)"
+      years: "2027"
+    - type: "Conference Reviewer"
+      venue: "ACM International Conference on Information and Knowledge Management (CIKM)"
+      years: "2026"
+
+zh:
+  bio:
+    - >-
+      我是<strong>朱心怡（Xinyi Zhu / Daisy）</strong>，将于<strong>2027 年 1 月 4 日</strong>加入<strong>香港浸会大学（HKBU）</strong>，担任<strong>研究助理教授（Research Assistant Professor）</strong>。我于 2026 年 11 月获得香港科技大学（广州）数据科学与分析博士学位，并获 <mark>Excellent PhD Defense</mark> 荣誉。
+    - >-
+      我的研究聚焦<strong>以数据为中心的人工智能、知识驱动推理与大语言模型</strong>，面向文档理解与金融智能等应用。我以<strong>独立第一作者</strong>身份在 <strong>KDD、SIGMOD、VLDB、ICDE 和 DASFAA</strong> 发表或获录用<strong>六篇论文</strong>，其中包括 KDD 2027 已录用论文。
+    - >-
+      我们的 <strong>K-Quant 创业项目</strong>获得了 <mark>2025 年华为奥林帕斯先锋奖</mark>、<mark>日内瓦国际发明展评审团嘉许金奖</mark>（<strong>全球前 2%；本年度中国最高奖项</strong>）及 <mark>Fintechathon 2025 冠军</mark>。我曾获<strong>CCF 学术报告一等奖</strong>，并担任 <strong>TKDE、TCSS、KDD 和 CIKM</strong> 审稿人。
+  directions:
+    - id: llm
+      title: "面向大语言模型的数据管理"
+      description: "研究长上下文与多模态文档理解中的高效检索、摘要生成和证据选择，以及面向智能体的数据系统。"
+      publication_ids:
+        - rst-sketch
+        - rag-sketch
+        - hypergraph-qa
+        - agent-centric-data
+    - id: knowledge
+      title: "知识构建与数据质量"
+      description: "通过多模态实体链接与远程监督去噪，为人工智能构建可靠知识与高质量数据。"
+      publication_ids:
+        - openmel
+        - triple-d
+    - id: finance
+      title: "知识驱动的金融智能"
+      description: "研究动态与时序金融知识库、知识驱动的股票预测，以及智能金融应用。"
+      publication_ids:
+        - hit
+        - t-finkb
+        - stock-prediction-survey
+  news:
+    - date: "2027.01.04"
+      text: "我将加入<strong>香港浸会大学</strong>，担任<strong>研究助理教授</strong>。"
+    - date: "已录用"
+      text: "面向可扩展大模型摘要生成的研究 <strong>RST-Sketch</strong> 已被 <strong>KDD 2027</strong> 录用。"
+    - date: "2026.11"
+      text: "我于香港科技大学（广州）完成博士学业，并获 <strong>Excellent PhD Defense</strong> 荣誉。"
+    - date: "2025"
+      text: "我们的 <strong>K-Quant</strong> 项目获得<strong>华为奥林帕斯先锋奖</strong>及 <strong>Fintechathon 冠军</strong>。"
+  honors:
+    - year: ""
+      title: "日内瓦国际发明展评审团嘉许金奖"
+      detail: "与 K-Quant 创业项目团队共同获得。全球前 2%；本年度中国最高奖项。"
+    - year: "2025"
+      title: "华为奥林帕斯先锋奖"
+      detail: "与 K-Quant 创业项目团队共同获得，研究课题为 Agentic AI-Native Data Foundation Challenge。"
+    - year: "2025"
+      title: "Fintechathon 冠军"
+      detail: "与 K-Quant 创业项目团队共同获得。"
+    - year: ""
+      title: "CCF 学术报告一等奖"
+      detail: ""
+    - year: "2026"
+      title: "Excellent PhD Defense"
+      detail: "香港科技大学（广州）。"
+    - year: "2023"
+      title: "FinTech Olympiad 银奖"
+      detail: "与 K-Quant 创业项目团队共同获得。"
+    - year: "2023"
+      title: "FinTech Awards 高校组银奖"
+      detail: "与 K-Quant 创业项目团队共同获得。"
+    - year: ""
+      title: "学业奖学金"
+      detail: "南开大学。"
+  education:
+    - period: "2022.09–2026.11"
+      institution: "香港科技大学（广州）"
+      degree: "数据科学与分析 博士"
+      detail: "Excellent PhD Defense · 导师：陈雷教授"
+    - period: "2021.09–2022.06"
+      institution: "香港科技大学"
+      degree: "大数据技术 硕士"
+      detail: ""
+    - period: "2017.09–2021.06"
+      institution: "南开大学"
+      degree: "信息安全与法学 双学士"
+      detail: ""
+  talks:
+    - institution: "香港浸会大学（HKBU）"
+      title: "Data-Centric AI in Finance: Enabling Knowledge-Driven Reasoning from Data Preparation to Generation"
+    - institution: "香港理工大学（PolyU）"
+      title: "LingCopilot: An LLM-Empowered Multi-agents No-Code Quantitative Trading System"
+  services:
+    - type: "期刊审稿人"
+      venue: "IEEE Transactions on Knowledge and Data Engineering（TKDE）"
+      years: "2024, 2026"
+    - type: "期刊审稿人"
+      venue: "IEEE Transactions on Computational Social Systems（TCSS）"
+      years: "2025"
+    - type: "会议审稿人"
+      venue: "ACM SIGKDD Conference on Knowledge Discovery and Data Mining（KDD）"
+      years: "2027"
+    - type: "会议审稿人"
+      venue: "ACM International Conference on Information and Knowledge Management（CIKM）"
+      years: "2026"

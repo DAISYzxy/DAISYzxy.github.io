@@ -1,0 +1,50 @@
+{% assign profile = site.data.profile[page.lang] %}
+{% assign cn = false %}{% if page.lang == 'zh' %}{% assign cn = true %}{% endif %}
+{% assign pubs_url = '/publications/' %}{% assign service_url = '/service/' %}{% if cn %}{% assign pubs_url = '/cn/publications/' %}{% assign service_url = '/cn/service/' %}{% endif %}
+<section class="hero" aria-labelledby="name">
+  <div class="hero-intro">
+    <p class="eyebrow">Hong Kong Baptist University</p>
+    <h1 id="name">Xinyi Zhu <span lang="zh-CN">朱心怡</span></h1>
+    <p class="appointment">{% if cn %}即将任职 Research Assistant Professor{% else %}Incoming Research Assistant Professor{% endif %}</p>
+    <p class="start-date">{% if cn %}2027 年 1 月 4 日入职 · 香港浸会大学{% else %}Starting 4 January 2027 · HKBU{% endif %}</p>
+    <div class="biography">{% for paragraph in profile.bio %}<p>{{ paragraph }}</p>{% endfor %}</div>
+    <div class="contact-links" aria-label="{% if cn %}联系方式{% else %}Contact and profiles{% endif %}">
+      <a class="email-link" href="mailto:xinyizhu@hkbu.edu.hk">xinyizhu@hkbu.edu.hk</a>
+      <a href="https://github.com/DAISYzxy">GitHub</a>
+      <a href="{{ '/files/Resume_Xinyi.pdf' | relative_url }}">{% if cn %}简历 PDF{% else %}CV PDF{% endif %}</a>
+    </div>
+  </div>
+  <figure class="portrait"><img src="{{ '/images/profile.png' | relative_url }}" width="1920" height="1280" alt="{% if cn %}朱心怡{% else %}Portrait of Xinyi Zhu{% endif %}" fetchpriority="high"><figcaption>Xinyi Zhu <span>· Daisy</span></figcaption></figure>
+</section>
+
+<section class="section" aria-labelledby="research">
+  <div class="section-heading"><h2 id="research">{% if cn %}研究方向{% else %}Research Directions{% endif %}</h2><span class="section-aside">{% if cn %}从数据到知识，再到智能{% else %}From data to knowledge to intelligence{% endif %}</span></div>
+  <div class="research-grid">
+    {% for direction in profile.directions %}
+    <article class="research-direction">
+      <h3>{{ direction.title }}</h3><p>{{ direction.description }}</p>
+      <div class="research-papers">{% for paper_id in direction.publication_ids %}{% assign paper = site.data.publications | where: 'id', paper_id | first %}<a href="{{ pubs_url | relative_url }}#{{ paper_id }}" title="{{ paper.title | escape }}">{% if paper.venue != '' %}{{ paper.venue }}{% else %}{% if cn %}在审论文{% else %}Under review{% endif %}{% endif %}</a>{% endfor %}</div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section" aria-labelledby="news">
+  <div class="section-heading"><h2 id="news">{% if cn %}最新动态{% else %}Recent Updates{% endif %}</h2></div>
+  <ul class="news-list">{% for item in profile.news %}<li><span class="news-date">{{ item.date }}</span><div>{{ item.text }}</div></li>{% endfor %}</ul>
+</section>
+
+<section class="section" aria-labelledby="selected-publications">
+  <div class="section-heading"><h2 id="selected-publications">{% if cn %}代表论文{% else %}Selected Publications{% endif %}</h2><a href="{{ pubs_url | relative_url }}">{% if cn %}全部论文{% else %}All publications{% endif %}</a></div>
+  <ul class="publication-list">{% for paper in site.data.publications %}{% if paper.selected %}{% include personal-publication.html paper=paper %}{% endif %}{% endfor %}</ul>
+</section>
+
+<section class="section" aria-labelledby="honors">
+  <div class="section-heading"><h2 id="honors">{% if cn %}部分荣誉与奖励{% else %}Selected Honors &amp; Recognition{% endif %}</h2></div>
+  <ul class="honors-list">{% for honor in profile.honors %}<li><span class="honor-year">{{ honor.year }}</span><div><h3>{{ honor.title }}</h3>{% if honor.detail != '' %}<p>{{ honor.detail }}</p>{% endif %}</div></li>{% endfor %}</ul>
+</section>
+
+<section class="section" aria-labelledby="education">
+  <div class="section-heading"><h2 id="education">{% if cn %}教育背景{% else %}Education{% endif %}</h2><a href="{{ service_url | relative_url }}">{% if cn %}学术报告与服务{% else %}Talks &amp; service{% endif %}</a></div>
+  <ul class="education-list">{% for item in profile.education %}<li><span class="education-period">{{ item.period }}</span><div><h3>{{ item.institution }}</h3><p>{{ item.degree }}</p>{% if item.detail != '' %}<p class="distinction">{{ item.detail }}</p>{% endif %}</div></li>{% endfor %}</ul>
+</section>

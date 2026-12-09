@@ -1,0 +1,89 @@
+- id: rst-sketch
+  title: "RST-Sketch: Rethinking Scalable LLM-based Summarization Beyond Query-Driven Retrieval"
+  authors: "Xinyi Zhu, Haoyang Li, Yongqi Zhang, Xujia Li, and Lei Chen"
+  venue: "KDD 2027"
+  status: "Accepted"
+  pdf: ""
+  code: ""
+  selected: true
+  topic: llm
+
+- id: hypergraph-qa
+  title: "Hypergraph Enhanced Evidence Selection for Long-Context Multimodal Document QA"
+  authors: "Wenxin Zhao, Jiachuan Wang, Xinyi Zhu, Jiake Ge, Haoyang Li, Yongqi Zhang, Shuangyin Li, and Lei Chen"
+  venue: "ICDE 2027"
+  status: ""
+  pdf: ""
+  code: ""
+  selected: false
+  topic: llm
+
+- id: rag-sketch
+  title: "Skyline Retrieval meets Set-Cover Chunk Merging: A Cost-Effective RAG-Sketch for Long-Context LLM QA"
+  authors: "Xinyi Zhu, Haoyang Li, Yongqi Zhang, and Lei Chen"
+  venue: "SIGMOD 2026"
+  status: ""
+  pdf: "https://dl.acm.org/doi/abs/10.1145/3802111"
+  code: ""
+  selected: true
+  topic: llm
+
+- id: openmel
+  title: "OpenMEL: Unsupervised Multimodal Entity Linking Using Noise-Free Expanded Queries and Global Coherence"
+  authors: "Xinyi Zhu, Yongqi Zhang, and Lei Chen"
+  venue: "VLDB 2025"
+  status: ""
+  pdf: "https://dl.acm.org/doi/10.14778/3742728.3742740"
+  code: "https://github.com/DAISYzxy/OpenMEL"
+  selected: true
+  topic: knowledge
+
+- id: triple-d
+  title: "Triple-d: Denoising Distant Supervision for High-quality Data Creation"
+  authors: "Xinyi Zhu, Yongqi Zhang, Lei Chen, and Kai Chen"
+  venue: "ICDE 2024"
+  status: ""
+  pdf: "https://ieeexplore.ieee.org/document/10597985"
+  code: "https://github.com/DAISYzxy/Triple-d"
+  selected: true
+  topic: knowledge
+
+- id: hit
+  title: "HIT - An Effective Approach to Build a Dynamic Financial Knowledge Base"
+  authors: "Xinyi Zhu, Hao Xin, Yanyan Shen, and Lei Chen"
+  venue: "DASFAA 2023"
+  status: ""
+  pdf: "https://link.springer.com/chapter/10.1007/978-3-031-30672-3_48"
+  code: "https://github.com/K-Quant/HiDy"
+  selected: true
+  topic: finance
+
+- id: t-finkb
+  title: "T-FinKB: A Platform of Temporal Financial Knowledge Base Construction"
+  authors: "Xinyi Zhu, Liping Wang, Hao Xin, Xiaohan Wang, Zhifeng Jia, Jiyao Wang, Chunming Ma, and Yuxiang Zeng"
+  venue: "ICDE 2023"
+  status: ""
+  pdf: "https://ieeexplore.ieee.org/document/10184672"
+  code: "https://github.com/K-Quant/K-Quant"
+  selected: true
+  topic: finance
+
+- id: stock-prediction-survey
+  title: "Methods for Acquiring and Incorporating Knowledge into Stock Price Prediction: A Survey"
+  authors: "Liping Wang, Jiawei Li, Lifan Zhao, Zhizhuo Kou, Xiaohan Wang, Xinyi Zhu, Hao Wang, Yanyan Shen, and Lei Chen"
+  venue: "ACM Computing Surveys"
+  status: ""
+  pdf: "https://dl.acm.org/doi/full/10.1145/3773079"
+  code: ""
+  selected: false
+  topic: finance
+
+- id: agent-centric-data
+  title: "Agent-Centric Data System: Architecture, Literature, and Challenges"
+  authors: "Zuohan Wu, Pengze Chen, Xinyi Zhu, Hao Wang, Jingbo Qiao, Jingyi Zou, Liping Wang, Zitong Qu, Xujia Li, and Lei Chen"
+  venue: ""
+  status: "under review"
+  pdf: ""
+  code: ""
+  selected: false
+  topic: llm

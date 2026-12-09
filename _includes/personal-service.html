@@ -1,0 +1,5 @@
+{% assign profile = site.data.profile[page.lang] %}
+{% assign cn = false %}{% if page.lang == 'zh' %}{% assign cn = true %}{% endif %}
+<div class="page-intro"><p class="eyebrow">{% if cn %}学术交流{% else %}Academic Community{% endif %}</p><h1>{% if cn %}学术报告与服务{% else %}Talks &amp; Service{% endif %}</h1></div>
+<section class="section first-section" aria-labelledby="talks"><div class="section-heading"><h2 id="talks">{% if cn %}学术报告{% else %}Seminar Talks{% endif %}</h2></div><ul class="talk-list">{% for talk in profile.talks %}<li><p class="talk-institution">{{ talk.institution }}</p><h3>{{ talk.title }}</h3></li>{% endfor %}</ul></section>
+<section class="section" aria-labelledby="service"><div class="section-heading"><h2 id="service">{% if cn %}审稿服务{% else %}Professional Service{% endif %}</h2></div><ul class="service-list">{% for service in profile.services %}<li><div><span class="service-type">{{ service.type }}</span><h3>{{ service.venue }}</h3></div><span class="service-years">{{ service.years }}</span></li>{% endfor %}</ul></section>

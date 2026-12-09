@@ -10,14 +10,14 @@ locale                   : "en-US"
 title                    : "Xinyi ZHU"
 title_separator          : "-"
 name                     : &name "Xinyi ZHU"
-description              : &description "The homepage of Xinyi"
+description              : &description "Xinyi Zhu — incoming Research Assistant Professor at Hong Kong Baptist University. Data-centric AI, knowledge-driven reasoning, and large language models."
 url                      : https://DAISYzxy.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "DAISYzxy/DAISYzxy.github.io"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
-future                   : true
+future                   : false
 read_more                : "disabled" # if enabled, adds "Read more" links to excerpts
 talkmap_link             : false #change to true to add link to talkmap on talks page
 comments:
@@ -82,12 +82,12 @@ analytics:
 author:
   name             : "Xinyi ZHU (Daisy)"
   avatar           : "profile.png"
-  bio              : "Nice to meet you!"
-  location         : "Guangzhou, China"
-  employer         :
+  bio              : "Incoming Research Assistant Professor at HKBU · January 2027"
+  location         : "Hong Kong"
+  employer         : "Hong Kong Baptist University (from January 2027)"
   pubmed           : 
   googlescholar    : 
-  email            :
+  email            : "xinyizhu@hkbu.edu.hk"
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
@@ -123,6 +123,31 @@ include:
   - _pages
   - files
 exclude:
+  - _posts
+  - _drafts
+  - _publications
+  - _teaching
+  - _talks
+  - _portfolio
+  - talkmap
+  - talkmap.ipynb
+  - markdown_generator
+  - files/paper1.pdf
+  - files/paper2.pdf
+  - files/paper3.pdf
+  - _pages/talks.html
+  - _pages/teaching.html
+  - _pages/portfolio.html
+  - _pages/talkmap.html
+  - _pages/page-archive.html
+  - _pages/collection-archive.html
+  - _pages/year-archive.html
+  - _pages/category-archive.html
+  - _pages/tag-archive.html
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/archive-layout-with-content.md
+  - _pages/terms.md
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
@@ -179,7 +204,7 @@ collections:
   #   output: true
   #   permalink: /:collection/:path/
   publications:
-    output: true
+    output: false
     permalink: /:collection/:path/
   # portfolio:
   #   output: true
@@ -255,7 +280,7 @@ sass:
 permalink: /:categories/:title/
 # paginate: 5 # amount of posts to show
 # paginate_path: /page:num/
-timezone: America/Los_Angeles # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: Asia/Hong_Kong # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
 # Plugins
@@ -267,6 +292,7 @@ plugins:
   - jekyll-redirect-from
 # mimic GitHub Pages with --safe
 whitelist:
+  - jekyll-redirect-from
   - jekyll-paginate
   - jekyll-sitemap
   - jekyll-gist
